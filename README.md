@@ -1,4 +1,6 @@
 # kubevm-provider-proxmox
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fvm-api%2Fvm-api-provider-proxmox.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fvm-api%2Fvm-api-provider-proxmox?ref=badge_shield)
+
 
 A [VM API](https://github.com/vm-api/vm-api)
 infrastructure provider for Proxmox VE. It backs a portable
@@ -85,3 +87,6 @@ at `config/`.
 ## License
 
 [Apache-2.0](LICENSE)
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fvm-api%2Fvm-api-provider-proxmox.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fvm-api%2Fvm-api-provider-proxmox?ref=badge_large)
